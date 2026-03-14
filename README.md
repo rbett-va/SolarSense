@@ -18,7 +18,6 @@
 
 🔗 [Live Demo](https://solar-energy-predict.streamlit.app/)  
 
-🔗 [GitHub Repository](https://github.com/christinemirimba/SolarSense)
 
 ---
 
@@ -40,7 +39,7 @@
 ## ⚙️ Installation & Setup
 ```bash
 # 1. Clone the repository
-git clone https://github.com/christinemirimba/SolarSense.git
+git clone https://github.com/rbett-va/SolarSense.git
 cd SolarSense
 
 # 2. Create and activate virtual environment
@@ -192,17 +191,12 @@ Ethical impact assessment framework
 
 ## 👥 Team
 
+**Reuben Bett** – Platform developer  
+📧 [`bett.devop@gmail.com`](mailto:bett.devop@gmail.com)
+
 **Christine Mirimba** – Machine Learning Engineer  
-📧 [`Let's Build 🚀`](mailto:mirimbachristine@gmail.com)
+📧 [`mirimbachristine@gmail.com`](mailto:mirimbachristine@gmail.com)
 
-**Alfred Nyongesa** – Data Analyst & System Optimization  
-📧 [`Let's Optimize ⚙️`](mailto:alfred.dev8@gmail.com)
-
-**Hannah Shekinah** – AI Ethics & Sustainability Specialist  
-📧 [`Let's Innovate 🌍`](mailto:hannahshekinah@gmail.com)
-
-**Joelina Quarshie** – Technical Writer & Research Coordinator  
-📧 [`Let's Document 📝`](mailto:joelinakq@gmail.com)
 
 
 
@@ -231,9 +225,6 @@ Streamlit for web app support
 
 ##  🔗 Links
 🔗 [Live Demo](https://solar-energy-predict.streamlit.app/)  
-
-🔗 [GitHub Repository](https://github.com/christinemirimba/SolarSense)
-
 🔗 [NASA POWER API] (https://power.larc.nasa.gov/docs/services/api/)
 
 ##  ✨ "Empowering sustainable energy transitions through machine learning" ☀️ Supporting UN Sustainable Development Goal 7: Affordable and Clean Energy ⭐ Star this repository if you find it helpful! 
